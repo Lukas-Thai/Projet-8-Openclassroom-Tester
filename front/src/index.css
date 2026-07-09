@@ -132,6 +132,71 @@ img {
   color: var(--coral);
 }
 
+/* Collapse (dépliant) ----------------------------------------------------- */
+
+.collapse {
+  margin-bottom: 24px;
+}
+
+.collapse__header {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 12px 22px;
+  background: var(--coral);
+  color: #ffffff;
+  border: none;
+  border-radius: 10px;
+  font-family: inherit;
+  font-size: 20px;
+  font-weight: 500;
+  text-align: left;
+  cursor: pointer;
+}
+
+.collapse__chevron {
+  width: 26px;
+  height: 26px;
+  flex-shrink: 0;
+  transition: transform 0.3s ease;
+}
+
+.collapse--open .collapse__chevron {
+  transform: rotate(180deg);
+}
+
+.collapse__panel {
+  display: grid;
+  grid-template-rows: 0fr;
+  transition: grid-template-rows 0.3s ease;
+}
+
+.collapse--open .collapse__panel {
+  grid-template-rows: 1fr;
+}
+
+.collapse__inner {
+  overflow: hidden;
+}
+
+.collapse__body {
+  margin-top: 8px;
+  padding: 20px 22px;
+  background: var(--gray);
+  border-radius: 10px;
+  color: var(--dark);
+  line-height: 1.5;
+}
+
+/* About page -------------------------------------------------------------- */
+
+.about-collapses {
+  max-width: 1024px;
+  margin: 0 auto;
+}
+
 
 .logo {
   display: block;
@@ -254,6 +319,20 @@ img {
 
   .card {
     height: 255px;
+  }
+
+  .collapse__header {
+    font-size: 15px;
+    padding: 10px 18px;
+  }
+
+  .collapse__chevron {
+    width: 20px;
+    height: 20px;
+  }
+
+  .collapse__body {
+    font-size: 14px;
   }
 
   .notfound__code {
