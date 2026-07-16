@@ -1,5 +1,5 @@
 import { render, screen } from '@testing-library/react'
-import Banner from '../Banner.jsx'
+import Banner from '../src/components/Banner.jsx'
 
 // Banner : composant SANS state → on vérifie le rendu selon les props.
 describe('Banner', () => {

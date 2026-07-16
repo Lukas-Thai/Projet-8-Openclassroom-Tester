@@ -1,5 +1,5 @@
 import { render } from '@testing-library/react'
-import Rating from '../Rating.jsx'
+import Rating from '../src/components/Rating.jsx'
 
 // Rating : composant SANS state → on vérifie le rendu selon la note reçue.
 describe('Rating', () => {

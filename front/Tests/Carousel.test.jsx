@@ -1,5 +1,5 @@
 import { render, screen, fireEvent } from '@testing-library/react'
-import Carousel from '../Carousel.jsx'
+import Carousel from '../src/components/Carousel.jsx'
 
 const PICTURES = ['photo-a.jpg', 'photo-b.jpg', 'photo-c.jpg']
 

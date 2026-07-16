@@ -1,5 +1,5 @@
 import { render, screen, fireEvent } from '@testing-library/react'
-import Collapse from '../Collapse.jsx'
+import Collapse from '../src/components/Collapse.jsx'
 
 // Collapse : composant AVEC state (ouvert / fermé).
 describe('Collapse', () => {
