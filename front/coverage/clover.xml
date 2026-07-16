@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<coverage generated="1783771279583" clover="3.2.0">
+  <project timestamp="1783771279583" name="All files">
+    <metrics statements="17" coveredstatements="17" conditionals="18" coveredconditionals="18" methods="11" coveredmethods="11" elements="46" coveredelements="46" complexity="0" loc="17" ncloc="17" packages="1" files="4" classes="4"/>
+    <file name="Banner.jsx" path="C:\Users\lukas\Desktop\OpenClassroom\Parcours Testeur\Projet 8\TesteurLogiciel_appli_location_immobiliere_React\front\src\components\Banner.jsx">
+      <metrics statements="1" coveredstatements="1" conditionals="4" coveredconditionals="4" methods="1" coveredmethods="1"/>
+      <line num="2" count="4" type="stmt"/>
+    </file>
+    <file name="Carousel.jsx" path="C:\Users\lukas\Desktop\OpenClassroom\Parcours Testeur\Projet 8\TesteurLogiciel_appli_location_immobiliere_React\front\src\components\Carousel.jsx">
+      <metrics statements="9" coveredstatements="9" conditionals="10" coveredconditionals="10" methods="5" coveredmethods="5"/>
+      <line num="4" count="16" type="stmt"/>
+      <line num="6" count="16" type="cond" truecount="4" falsecount="0"/>
+      <line num="7" count="2" type="stmt"/>
+      <line num="10" count="14" type="stmt"/>
+      <line num="11" count="2" type="cond" truecount="2" falsecount="0"/>
+      <line num="13" count="14" type="stmt"/>
+      <line num="14" count="5" type="cond" truecount="2" falsecount="0"/>
+      <line num="16" count="14" type="stmt"/>
+      <line num="18" count="14" type="stmt"/>
+    </file>
+    <file name="Collapse.jsx" path="C:\Users\lukas\Desktop\OpenClassroom\Parcours Testeur\Projet 8\TesteurLogiciel_appli_location_immobiliere_React\front\src\components\Collapse.jsx">
+      <metrics statements="3" coveredstatements="3" conditionals="2" coveredconditionals="2" methods="3" coveredmethods="3"/>
+      <line num="4" count="7" type="stmt"/>
+      <line num="6" count="7" type="stmt"/>
+      <line num="11" count="3" type="stmt"/>
+    </file>
+    <file name="Rating.jsx" path="C:\Users\lukas\Desktop\OpenClassroom\Parcours Testeur\Projet 8\TesteurLogiciel_appli_location_immobiliere_React\front\src\components\Rating.jsx">
+      <metrics statements="4" coveredstatements="4" conditionals="2" coveredconditionals="2" methods="2" coveredmethods="2"/>
+      <line num="1" count="1" type="stmt"/>
+      <line num="4" count="5" type="stmt"/>
+      <line num="6" count="5" type="stmt"/>
+      <line num="9" count="25" type="stmt"/>
+    </file>
+  </project>
+</coverage>
